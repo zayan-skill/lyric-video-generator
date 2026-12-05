@@ -1,0 +1,168 @@
+{
+  "title": "Pagi Cerah di Tepi Sungai (Contoh Fiktif)",
+  "artist": "Lirik contoh buatan sendiri",
+  "audio": "audio/example-tone.mp3",
+  "duration": 16.94,
+  "lines": [
+    {
+      "section": "verse",
+      "words": [
+        {
+          "text": "Pagi",
+          "start": 1.0,
+          "end": 1.38
+        },
+        {
+          "text": "cerah",
+          "start": 1.44,
+          "end": 1.82
+        },
+        {
+          "text": "di",
+          "start": 1.88,
+          "end": 2.26
+        },
+        {
+          "text": "tepi",
+          "start": 2.32,
+          "end": 2.7
+        },
+        {
+          "text": "sungai",
+          "start": 2.76,
+          "end": 3.14
+        }
+      ]
+    },
+    {
+      "section": "verse",
+      "words": [
+        {
+          "text": "Angin",
+          "start": 3.75,
+          "end": 4.13
+        },
+        {
+          "text": "lembut",
+          "start": 4.19,
+          "end": 4.57
+        },
+        {
+          "text": "menyapa",
+          "start": 4.63,
+          "end": 5.01
+        },
+        {
+          "text": "daun",
+          "start": 5.07,
+          "end": 5.45
+        }
+      ]
+    },
+    {
+      "section": "chorus",
+      "words": [
+        {
+          "text": "Kita",
+          "start": 6.06,
+          "end": 6.44
+        },
+        {
+          "text": "berjalan",
+          "start": 6.5,
+          "end": 6.88
+        },
+        {
+          "text": "sambil",
+          "start": 6.94,
+          "end": 7.32
+        },
+        {
+          "text": "bernyanyi",
+          "start": 7.38,
+          "end": 7.76
+        }
+      ]
+    },
+    {
+      "section": "chorus",
+      "words": [
+        {
+          "text": "Menyambut",
+          "start": 8.37,
+          "end": 8.75
+        },
+        {
+          "text": "hari",
+          "start": 8.81,
+          "end": 9.19
+        },
+        {
+          "text": "yang",
+          "start": 9.25,
+          "end": 9.63
+        },
+        {
+          "text": "baru",
+          "start": 9.69,
+          "end": 10.07
+        }
+      ]
+    },
+    {
+      "section": "verse",
+      "words": [
+        {
+          "text": "Burung",
+          "start": 10.68,
+          "end": 11.06
+        },
+        {
+          "text": "kecil",
+          "start": 11.12,
+          "end": 11.5
+        },
+        {
+          "text": "terbang",
+          "start": 11.56,
+          "end": 11.94
+        },
+        {
+          "text": "melayang",
+          "start": 12.0,
+          "end": 12.38
+        }
+      ]
+    },
+    {
+      "section": "outro",
+      "words": [
+        {
+          "text": "Sampai",
+          "start": 12.99,
+          "end": 13.37
+        },
+        {
+          "text": "jumpa",
+          "start": 13.43,
+          "end": 13.81
+        },
+        {
+          "text": "di",
+          "start": 13.87,
+          "end": 14.25
+        },
+        {
+          "text": "esok",
+          "start": 14.31,
+          "end": 14.69
+        },
+        {
+          "text": "pagi",
+          "start": 14.75,
+          "end": 15.13
+        }
+      ]
+    }
+  ]
+}

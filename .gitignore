@@ -1,0 +1,10 @@
+node_modules/
+out/
+*.mp4
+*.mov
+.DS_Store
+__pycache__/
+*.pyc
+# Audio lagu pribadi jangan ikut ter-commit; contoh placeholder tetap disertakan
+public/audio/*
+!public/audio/example-tone.mp3

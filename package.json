@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545"
+  },
+  "description": "Generator video lirik karaoke dengan Remotion: gaya Kinetic Typography dan Code Editor, timing kata dari faster-whisper.",
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "name": "lyric-video-generator",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "render:code": "remotion render src/index.ts CodeEditorExample out/code-editor.mp4",
+    "render:kinetic": "remotion render src/index.ts KineticExample out/kinetic.mp4",
+    "still:code": "remotion still src/index.ts CodeEditorExample out/code-editor.png --frame=150",
+    "still:kinetic": "remotion still src/index.ts KineticExample out/kinetic.png --frame=150",
+    "typecheck": "tsc --noEmit"
+  },
+  "version": "1.0.0"
+}
